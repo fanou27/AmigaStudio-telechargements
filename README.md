@@ -8,10 +8,10 @@ l'envoi vers la THEA (clé USB, réseau, câble).
 
 | Système | Fichier |
 |---|---|
-| Windows 10 / 11 (64 bits) | `AmigaStudio-0.8.1-windows.exe` - Windows dit « Windows a protégé votre ordinateur » : *Informations complémentaires* > *Exécuter quand même* |
-| Linux (Mint 22, Ubuntu 24.04...) | `AmigaStudio-0.8.1-linux.run` - dans un terminal : `sh AmigaStudio-0.8.1-linux.run` |
+| Windows 10 / 11 (64 bits) | `AmigaStudio-0.9.0-windows.exe` - Windows dit « Windows a protégé votre ordinateur » : *Informations complémentaires* > *Exécuter quand même* |
+| Linux (Mint 22, Ubuntu 24.04...) | `AmigaStudio-0.9.0-linux.run` - dans un terminal : `sh AmigaStudio-0.9.0-linux.run` |
 
-Le guide pas à pas est joint à chaque version (`AmigaStudio_0.8.1_installation.pdf`).
+Le guide pas à pas est joint à chaque version (`AmigaStudio_0.9.0_installation.pdf`).
 Le Kickstart et le système de la THEA1200 ne sont pas fournis : AmigaStudio les prend sur ta clé.
 
 *by Fanou & Claude* - (c) 2026 ALONSO Stéphane [Fanou], aidé par Claude. Licence MIT.
